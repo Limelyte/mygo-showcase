@@ -1286,3 +1286,14 @@
   author: xueelf
   mode: native
   image: images/textend.jpg
+
+- name: Chute
+  description: >-
+    A fast mail app for Mac, iPhone and iPad, for Gmail, Microsoft 365 and IMAP
+    accounts. Every read comes from a local cache built for a million messages,
+    and a command line, an API and an MCP server let AI agents work with your
+    mail too.
+  url: https://mailchute.app
+  author: Limelyte
+  mode: native
+  image: images/chute.jpg
